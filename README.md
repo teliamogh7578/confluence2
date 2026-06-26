@@ -1,6 +1,6 @@
 # Parkalore — Predictive Parking-Enforcement Intelligence for Bengaluru
 
-**Live demo → https://parkalore.vercel.app**  ·  Flipkart GRiD 2.0 · Round 2 · **Problem Statement 1** (on-street parking)
+**Live demo → https://parkalore.vercel.app** 
 
 > Predict tomorrow's illegal-parking hotspots, rank them by **traffic impact** (not ticket count), deploy the 10 tow-trucks where the road actually chokes — and route the chronic spots no ticket can fix to **DULT / GBA** as structural and pricing plans. Trained only on the provided 298k-row BTP dataset; honest about what it can and can't show.
 
