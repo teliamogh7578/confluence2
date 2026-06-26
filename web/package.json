@@ -1,0 +1,29 @@
+{
+  "name": "astram-park-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@deck.gl/core": "9.0.27",
+    "@deck.gl/layers": "9.0.27",
+    "@deck.gl/react": "9.0.27",
+    "react-map-gl": "7.1.7",
+    "maplibre-gl": "4.5.0",
+    "recharts": "2.12.7"
+  },
+  "overrides": {
+    "@luma.gl/core": "9.0.27",
+    "@luma.gl/engine": "9.0.27",
+    "@luma.gl/webgl": "9.0.27",
+    "@luma.gl/constants": "9.0.27",
+    "@luma.gl/shadertools": "9.0.27"
+  }
+}

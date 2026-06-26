@@ -1,0 +1,9 @@
+# ASTraM-PARK Python pipeline — run on a Python 3.11 or 3.12 venv.
+# (Python 3.14 may lack ML wheels; pin a 3.11/3.12 interpreter.)
+pandas==2.2.2
+numpy==1.26.4
+lightgbm==4.3.0
+scikit-learn==1.4.2
+umap-learn==0.5.6
+pyarrow==16.1.0
+duckdb==1.0.0

@@ -1,0 +1,1 @@
+{"product":"Parkalore","n_rows":298445,"n_cells":7814,"n_active_cells":5353,"grid":"3-decimal ~110m","forecast_unit":"cell x week","model":"LightGBM (log1p) + persistence baselines","chronic_cells":88,"data_range":"2023-11-10 .. 2024-04-08","generated_at":"2026-06-17T10:44:11"}

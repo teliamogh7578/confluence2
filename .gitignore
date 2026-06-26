@@ -1,0 +1,28 @@
+# data (lives on E:, never committed — prototype reads it locally)
+# anchored to repo root so it does NOT also match web/public/data/ (the web app's
+# committed JSON contract, which a clean Vercel build must ship).
+/data/
+*.csv
+
+# intermediate artifacts
+*.parquet
+*.feather
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# node / next.js
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+
+# os
+.DS_Store
+Thumbs.db
+
+# NOTE: outputs/*.json ARE committed — they are the web app's data contract.
